@@ -1,6 +1,5 @@
 <?php
 
-
 it('emits the entry type and optional description without the retired metadata', function () {
     registryAt('beam.realm', ['tenant' => 'a'], description: 'Realm definitions available to this host.');
 

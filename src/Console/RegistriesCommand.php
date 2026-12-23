@@ -215,6 +215,4 @@ class RegistriesCommand extends Command
         // for what it is holding is the same route `RegistryIndex::declarationOf()` takes.
         return $store instanceof BasicRegistry ? $store->declaration() : null;
     }
-
-
 }
